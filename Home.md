@@ -21,11 +21,11 @@ The map can be extracted from resources, it is a SRLE asset (search for SRLE).
 
 You can also download high quality lossless source directly from here:
 
-65536x65536 image in 8 horizontal chunks by [LongerWarrior](https://discord.com/channels/1296237928552599652/1296241532789067797/1314964686269317120) from the [Stalker Modding Community Discord](https://discord.gg/WNrwkbkqZv).
-
 * https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi
 
-Managed to combine them into a single 32768x32768 hq 100 Mb jpeg (png would be 1.8 Gb).
+It's a 65536x65536 image in 8 horizontal chunks by [LongerWarrior](https://discord.com/channels/1296237928552599652/1296241532789067797/1314964686269317120) from the [Stalker Modding Community Discord](https://discord.gg/WNrwkbkqZv).
+
+I've managed to combine them into a single 32768x32768 hq 100 Mb jpeg (png would be 1.8 Gb).
 
 * https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM
 
