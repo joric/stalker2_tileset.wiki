@@ -3,9 +3,7 @@ Welcome to the stalker2_tileset wiki!
 * Live demo: https://joric.github.io/stalker2_tileset/
 
 I hosted the tileset on GitHub to have an access from other project and support the community.
-
 It's just a little bit under 1GB allowed on GitHub Pages.
-
 Please DO NOT download tiles directly from the repository, you can use it as tileserver or download below.
 
 ### Download
