@@ -2,6 +2,8 @@ Welcome to the stalker2_tileset wiki!
 
 * Live demo: https://joric.github.io/stalker2_tileset/
 
+### Download
+
 You can download the full tileset here:
 
 * [Download](https://drive.google.com/file/d/1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW/view?usp=drive_link) (841 Mb)
