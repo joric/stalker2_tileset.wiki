@@ -17,7 +17,7 @@ You can download the entire tileset here (Google Drive, 841 Mb):
 
 It's in medium quality JPG 512x512 px tiles, 7 zoom levels, full map is 64k (65536x65536).
 
-The map can be extracted from resources, it is a SRLE asset (search for SRLE in FModel).
+The map can be extracted from resources, it is a SRLE asset (search for SRLE in FModel, use [ZenTools](https://github.com/LongerWarrior/ZenTools)).
 
 You can also download high quality lossless source directly from here:
 
