@@ -4,9 +4,15 @@ Welcome to the stalker2_tileset wiki!
 
 ### Download
 
-You can download the full tileset here:
+You can download the entire tileset here (Google Drive):
 
 * [Download](https://drive.google.com/file/d/1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW/view?usp=drive_link) (841 Mb)
+
+It's in medium quality JPG 512x512 px tiles, 7 zoom levels, full map is 64k (65536x65536).
+
+You can also download the lossless source here:
+
+* https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi
 
 ### Details
 
