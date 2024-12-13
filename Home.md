@@ -53,9 +53,8 @@ window.onload = function() {
     layers: [
       L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {
         tileSize: 512,
-        maxNativeZoom: 7,
         maxZoom: 7,
-        bounds: [[0, 0],[-512,512]],
+        bounds: [[0,0],[-512,512]],
       })
     ],
   })
