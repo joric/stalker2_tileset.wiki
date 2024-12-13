@@ -15,7 +15,7 @@ You can download the entire tileset here (Google Drive, 841 Mb, medium quality 5
 
 * https://drive.google.com/file/d/1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW
 
-You can also download high quality lossless source from here, it's a full resolution(64k x 64k) map in 8 horizontal chunks:
+You can also download high quality lossless source from here, it's a full resolution (64k x 64k) map in 8 horizontal chunks:
 
 * https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfR by [LongerWarrior](https://discord.com/channels/1296237928552599652/1296241532789067797/1314964686269317120) from [Stalker Mod Discord](https://discord.gg/WNrwkbkqZv).
 
