@@ -2,8 +2,6 @@ Welcome to the stalker2_tileset wiki!
 
 * Live demo: https://joric.github.io/stalker2_tileset/
 
-This is from game version 1.0.3.
-
 I hosted the tileset on GitHub to have an access from other project and support the community.
 It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
 
@@ -21,7 +19,7 @@ Processing a 64k image is kind of hard so I combined those chunks into a single 
 
 * [My Google Drive/Stalker 2 folder](https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM) (You can download all the stuff here, also see scripts directory)
 
-There's a seam in the middle of the map, it's not bad converting, it's in the game (chunk_5). Looking forward for a fix.
+There's a seam in the middle of the map, it's not bad converting, it's in the game (1.0.3). Looking forward for a fix.
 
 ![vHP6v3w](https://github.com/user-attachments/assets/ad19a5e2-2ee1-4946-a67c-f2fccf3650fa)
 
