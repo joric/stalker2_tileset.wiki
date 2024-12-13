@@ -7,7 +7,7 @@ It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS stora
 
 The example is minimal, may be much better with canvas rendering and edge buffer, but this is for the another repository.
 
-Please do not download the files directly from the repository. You can use it as tileserver or download below. 
+Please do not download the files directly from GitHub. You can use it as tileserver or download below. 
 
 ### Download
 
