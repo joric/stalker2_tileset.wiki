@@ -17,7 +17,7 @@ It's in medium quality JPG 512x512 px tiles, 7 zoom levels, full map is 64k (655
 
 You can also download high quality lossless source directly from here:
 
-65536x65536 image in 8 horizontal chunks by LongerWarrior from the Stalker Modding Community Discord ([invite](https://discord.gg/WNrwkbkqZv), [message](https://discord.com/channels/1296237928552599652/1296241532789067797/1314964686269317120)).
+65536x65536 image in 8 horizontal chunks by [LongerWarrior](https://discord.com/channels/1296237928552599652/1296241532789067797/1314964686269317120) from the [Stalker Modding Community Discord](https://discord.gg/WNrwkbkqZv).
 
 * https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi
 
