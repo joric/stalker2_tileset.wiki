@@ -23,6 +23,8 @@ Processing a 64k image is kind of hard so I combined those chunks into a single 
 
 There's a seam in the middle of the map, it's not bad converting, it's in the game (chunk_5).
 
+![vHP6v3w](https://github.com/user-attachments/assets/ad19a5e2-2ee1-4946-a67c-f2fccf3650fa)
+
 ### Example
 
 You can use this repository as a tileserver, minimal example:
