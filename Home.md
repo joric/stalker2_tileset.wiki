@@ -19,7 +19,7 @@ You can look for high quality lossless source on [S.T.A.L.K.E.R. 2 Moding Commun
 
 Processing a 64k image is kind of hard so I combined those chunks into a single 32k 100 Mb jpeg (png would be 1.8 Gb).
 
-* [My Google Drive/Stalker 2 folder](https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM) (see scripts directory also)
+* [My Google Drive/Stalker 2 folder](https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM) (You can download all the stuff here, also see scripts directory)
 
 There's a seam in the middle of the map, it's not bad converting, it's in the game (chunk_5).
 
