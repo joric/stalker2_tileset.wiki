@@ -21,9 +21,9 @@ You can also download high quality lossless source from here, it's a full resolu
 
 The bitmaps for each region for high/low/medium mips are in one of the paks, dont recall whih, it is a SRLE asset. Search for SRLE in FModel, ask @LongerWarrior for help. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. 
 
-I've managed to combine them into a single 32768x32768 hq 100 Mb jpeg (png would be 1.8 Gb).
+I've managed to combine those chanks into a single 32768x32768 hq 100 Mb jpeg (png would be 1.8 Gb).
 
-* https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM
+* https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM (see scripts directory also)
 
 There's a seam in the middle of the map, it's not bad converting, it's in a game (chunk_5).
 
