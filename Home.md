@@ -7,13 +7,11 @@ It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS stora
 
 Please DO NOT download the files directly from the repository, you can use it as tileserver or download below.
 
-This is from game version 1.0.3.
-
 ### Download
 
 You can download the entire tileset here (Google Drive, medium quality 512 px JPG tiles, full map is 65536x65536):
 
-* [stalker2_tileset.64k.jpg.512px.zip](https://drive.google.com/file/d/1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW) (822M)
+* [stalker2_tileset.64k.jpg.512px.zip](https://drive.google.com/file/d/1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW) (822M) (This is from game version 1.0.3.)
 
 You can look for high quality lossless source on [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv). LongerWarrior managed to export full resolution (64k x 64k) map in 8 horizontal chunks. The bitmaps for each region for high/low/medium mips are in one of the paks, dont recall whih, it is a SRLE asset. Search for SRLE in FModel, ask for help. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. 
 
