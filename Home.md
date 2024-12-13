@@ -29,8 +29,6 @@ Managed to combine them into a single 32768x32768 hq 100 Mb jpeg (png would be 1
 
 There's a seam in the middle of the map, it's not bad converting, it's in a game (chunk_5).
 
-Also see this Reddit post: https://www.reddit.com/r/stalker/comments/1h96mur/the_oko_detector_is_also_in_the_game_files/m1ngft0/
-
 ### Example
 
 You can use this repository as a tileserver, minimal example:
