@@ -5,6 +5,8 @@ Welcome to the stalker2_tileset wiki!
 I hosted the tileset on GitHub to have an access from other project and support the community.
 It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
 
+The map example is minimal, it can be much better with offcanvas rendering and edge buffer.
+
 Please do not download the files directly from the repository. You can use it as tileserver or download below. 
 
 ### Download
@@ -16,6 +18,7 @@ You can download the entire tileset here (Google Drive, medium quality 512 px JP
 You can look for high quality lossless source on [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv). LongerWarrior managed to export full resolution (64k x 64k) map in 8 horizontal chunks. The bitmaps for each region for high/low/medium mips are in one of the paks, dont recall whih, it is a SRLE asset. Search for SRLE in FModel, ask for help. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format.
 
 * [LongerWarrior's Google Drive folder, chunks 1-8](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (about 5Gb total)
+* [
 
 Processing a 64k image is kind of hard so I combined those chunks into a single 32k 100 Mb jpeg (png would be 1.8 Gb).
 
