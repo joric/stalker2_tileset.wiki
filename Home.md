@@ -7,7 +7,7 @@ It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS stora
 
 Please DO NOT download the files directly from the repository, you can use it as tileserver or download below.
 
-This is taken from game version 1.0.3.
+This is from game version 1.0.3.
 
 ### Download
 
