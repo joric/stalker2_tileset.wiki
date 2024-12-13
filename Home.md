@@ -5,7 +5,7 @@ Welcome to the stalker2_tileset wiki!
 I hosted the tileset on GitHub to have an access from other project and support the community.
 It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
 
-The map example is minimal, may be much better with the off-canvas rendering and edge buffer, but this is just a tileserver.
+The map example is minimal, may be much better with the off-canvas rendering and edge buffer.
 
 Please do not download the files directly from the repository. You can use it as tileserver or download below. 
 
