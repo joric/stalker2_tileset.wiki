@@ -25,7 +25,7 @@ I've managed to combine those chanks into a single 32768x32768 hq 100 Mb jpeg (p
 
 * https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM (see scripts directory also)
 
-There's a seam in the middle of the map, it's not bad converting, it's in a game (chunk_5).
+There's a seam in the middle of the map, it's not bad converting, it's in the game (chunk_5).
 
 ### Example
 
