@@ -17,13 +17,13 @@ You can download the entire tileset here (Google Drive, 841 Mb):
 
 It's in medium quality JPG 512x512 px tiles, 7 zoom levels, full map is 64k (65536x65536).
 
-The map can be extracted from resources, it is a SRLE asset (search for SRLE in FModel, ask @LongerWarrior).
-
-You can also download high quality lossless source directly from here:
+You can also download high quality lossless source from here, it's a full resolution(64k x 64k) map in 8 horizontal chunks:
 
 * https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi
 
-It's a 65536x65536 image in 8 horizontal chunks by [LongerWarrior](https://discord.com/channels/1296237928552599652/1296241532789067797/1314964686269317120) from the [Stalker Modding Community Discord](https://discord.gg/WNrwkbkqZv).
+Extracted by [LongerWarrior](https://discord.com/channels/1296237928552599652/1296241532789067797/1314964686269317120) from the [Stalker Modding Community Discord](https://discord.gg/WNrwkbkqZv).
+
+The bitmaps for each region for high/low/medium mips are in one of the paks, dont recall whih, it is a SRLE asset. Search for SRLE in FModel, ask @LongerWarrior for help. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format. 
 
 I've managed to combine them into a single 32768x32768 hq 100 Mb jpeg (png would be 1.8 Gb).
 
