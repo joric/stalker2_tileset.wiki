@@ -11,7 +11,7 @@ This is taken from game version 1.0.3.
 
 ### Download
 
-You can download the entire tileset here (Google Drive, 841 Mb, medium quality 512 px JPG tiles, 7 zoom levels, full map is 65536x65536):
+You can download the entire tileset here (Google Drive, 841 Mb, medium quality 512 px JPG tiles, full map is 65536x65536):
 
 * https://drive.google.com/file/d/1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW
 
