@@ -69,4 +69,5 @@ window.onload = function() {
 ## References
 
 * https://github.com/joric/maps/wiki/Fallout-London
+* https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 
