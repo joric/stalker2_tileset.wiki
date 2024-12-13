@@ -21,7 +21,7 @@ Processing a 64k image is kind of hard so I combined those chunks into a single 
 
 * [My Google Drive/Stalker 2 folder](https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM) (You can download all the stuff here, also see scripts directory)
 
-There's a seam in the middle of the map, it's not bad converting, it's in the game (chunk_5).
+There's a seam in the middle of the map, it's not bad converting, it's in the game (chunk_5). Looking forward for a fix.
 
 ![vHP6v3w](https://github.com/user-attachments/assets/ad19a5e2-2ee1-4946-a67c-f2fccf3650fa)
 
