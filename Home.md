@@ -15,7 +15,7 @@ You can download the entire tileset here (Google Drive, medium quality 512 px JP
 
 You can look for high quality lossless source on [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv). LongerWarrior managed to export full resolution (64k x 64k) map in 8 horizontal chunks. The bitmaps for each region for high/low/medium mips are in one of the paks, dont recall whih, it is a SRLE asset. Search for SRLE in FModel, ask for help. You can't extract it normally, it is not an asset FModel can process, you need to extract raw bitmap data and convert it to typical container/format.
 
-* [LongerWarrior's Google Drive download folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (about 5Gb)
+* [LongerWarrior's Google Drive download folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (about 5Gb total)
 
 Processing a 64k image is kind of hard so I combined those chunks into a single 32k 100 Mb jpeg (png would be 1.8 Gb).
 
