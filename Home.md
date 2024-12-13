@@ -2,6 +2,12 @@ Welcome to the stalker2_tileset wiki!
 
 * Live demo: https://joric.github.io/stalker2_tileset/
 
+I hosted the tileset on GitHub to have an access from other project and support the community.
+
+It's just a little bit under 1GB allowed on GitHub Pages.
+
+Please DO NOT download tiles directly from the repository, you can use it as tileserver or download below.
+
 ### Download
 
 You can download the entire tileset here (Google Drive, 841 Mb):
@@ -32,8 +38,6 @@ Managed to combine them into a single 32768x32768 hq 100 Mb jpeg (png would be 1
 There's a seam in the middle of the map, it's not bad converting, it's in a game (chunk_5).
 
 Also see this Reddit post: https://www.reddit.com/r/stalker/comments/1h96mur/the_oko_detector_is_also_in_the_game_files/m1ngft0/
-
-Please DO NOT download tiles from the github repository, you can use it as tileserver, e.g.
 
 ```html
 <!DOCTYPE html>
