@@ -15,15 +15,7 @@ You can download the entire tileset here (Google Drive, 841 Mb):
 
 It's in medium quality JPG 512x512 px tiles, 7 zoom levels, full map is 64k (65536x65536).
 
-You can also download the lossless source here (Google Drive, 8 65536x8192 strips, about 5 GB):
-
-* https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi
-
-### Details
-
-The map can be extracted from resources, it is a SRLE asset (search for SRLE).
-
-You can download high quality source directly from here:
+You can also download high quality lossless source directly from here:
 
 65536x65536 image in 8 horizontal chunks by LongerWarrior from [stalker modding community discord](https://discord.gg/WNrwkbkqZv)
 
@@ -36,7 +28,13 @@ Managed to combine them into a single 32768x32768 hq 100 Mb jpeg (png would be 1
 
 There's a seam in the middle of the map, it's not bad converting, it's in a game (chunk_5).
 
+The map can be extracted from resources, it is a SRLE asset (search for SRLE).
+
 Also see this Reddit post: https://www.reddit.com/r/stalker/comments/1h96mur/the_oko_detector_is_also_in_the_game_files/m1ngft0/
+
+### Example
+
+You can use this repository as a tileserver, minimal example:
 
 ```html
 <!DOCTYPE html>
