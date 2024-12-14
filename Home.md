@@ -61,8 +61,17 @@ window.onload = function() {
 </script>
 ```
 
+For the markers you'd have to scan all .cfg files in GameData and extract marker coordinates, and make a new CRS (about 8000000 units wide).
+
+To locate the markers just draw them all and compare them to the existing maps. Drawing 130k+ markers would need an OpenGL layer (e.g. pixi).
+
+![image](https://github.com/user-attachments/assets/7386b3a5-a804-4660-8791-157733f2d5ac)
+
+If you make a map, using Leaflet is not the best choice, probably, because elevation in 3d really helps, I used maptalks for 3D.
+
 ## References
 
 * https://github.com/joric/maps/wiki/Fallout-London
+* https://joric.github.io/supraland/3d/
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 
