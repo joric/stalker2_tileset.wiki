@@ -66,7 +66,7 @@ To identify the markers draw them all and compare them to the existing maps. Dra
 
 ![image](https://github.com/user-attachments/assets/7386b3a5-a804-4660-8791-157733f2d5ac)
 
-Using Leaflet is not the best choice, probably, because elevation in 3d really helps, I used maptalks for 3D maps.
+Using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
 
 ## References
 
