@@ -62,12 +62,11 @@ window.onload = function() {
 ```
 
 For the markers you'd have to scan all .cfg files in GameData and extract marker coordinates, and make a new CRS (about 8000000 units wide).
-
 To identify the markers draw them all and compare them to the existing maps. Drawing 100k+ markers would need an OpenGL layer (e.g. pixi).
+Using Leaflet is not the best choice, probably, because elevation in 3d really helps, I used maptalks for 3D.
 
 ![image](https://github.com/user-attachments/assets/7386b3a5-a804-4660-8791-157733f2d5ac)
 
-If you make a map, using Leaflet is not the best choice, probably, because elevation in 3d really helps, I used maptalks for 3D.
 
 ## References
 
