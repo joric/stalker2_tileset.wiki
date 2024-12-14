@@ -61,8 +61,7 @@ window.onload = function() {
 </script>
 ```
 
-For the markers you'd have to scan all .cfg files in GameData and extract marker coordinates, and make a new CRS (about 812780 units wide).
-To identify the markers draw them all and compare them to the existing maps. Drawing 100k+ markers would need an OpenGL layer (e.g. pixi).
+For the markers you'd have to scan all .cfg files in GameData and extract marker coordinates. To identify the markers, draw them all in the new CRS (about 812780 units wide) and compare them to the existing maps. Drawing 100k+ markers would need an OpenGL layer (e.g. pixi).
 
 ![image](https://github.com/user-attachments/assets/7386b3a5-a804-4660-8791-157733f2d5ac)
 
