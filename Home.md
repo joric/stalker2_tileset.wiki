@@ -64,9 +64,11 @@ window.onload = function() {
 ```
 
 For the markers you'd have to scan all .cfg files in GameData and extract spawn coordinates and other properties. I personally just use FModel to export all .cfg files as raw data. To identify the markers, draw them all in the square CRS (about 812780 units wide) and compare them to the existing maps.
-Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
+Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
 
 ![image](https://github.com/user-attachments/assets/7386b3a5-a804-4660-8791-157733f2d5ac)
+
+Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
 
 ## References
 
