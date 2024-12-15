@@ -27,7 +27,7 @@ Processing a 64k image is kind of hard so I combined those chunks into a single 
 * [stalker2_map_joric.32768x32768.hq.jpg](https://drive.google.com/file/d/1zblPwn22soiv2_3HiCrLhwa6G04oTaBp) (105 Mb)
 * [Google Drive/Stalker 2 folder](https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM) (You can download more stuff here, see scripts directory for example)
 
-The tileset is cut with [gentiles.py](https://github.com/joric/supraland/wiki/Scripts#gentilespy) from the 32k image and then the last level was cut separately using one of those scripts on the Google Drive.
+The tileset was cut with [gentiles.py](https://github.com/joric/supraland/wiki/Scripts#gentilespy) from the 32k image and then the last level was cut separately using one of those scripts on the Google Drive.
 
 There's a seam in the middle of the map, it's not bad converting, it's in the game (1.0.3). Looking forward to the next update.
 
