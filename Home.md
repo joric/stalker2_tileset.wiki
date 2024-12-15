@@ -1,5 +1,7 @@
 Welcome to the stalker2_tileset wiki!
 
+This repository hosts stalker 2 PDA tileset in the original 65536 x 65536 resolution (4 gigapixels), 512 x 512 px jpeg tiles, 7 zoom levels.
+
 * Live demo: https://joric.github.io/stalker2_tileset/
 
 I hosted the tileset on GitHub to have an access from other project and support the community.
