@@ -70,7 +70,7 @@ For the markers you'd have to scan all .cfg files in GameData and extract spawn 
 To identify the markers, draw them all in the square CRS (about 812780 units wide) and compare them to the existing maps.
 Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
 
-I haven't yet tried modding the game, but I could start from putting those CA_stand_pee ESpawnType::ContextualAction in every corner.
+I haven't yet tried modding the game, but we certainly need more CA_stand_pee ESpawnType::ContextualAction, let's put them in every corner.
 
 ![Untitled](https://github.com/user-attachments/assets/d1db638f-ffd7-4a10-a328-39774f7ab720)
 
