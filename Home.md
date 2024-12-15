@@ -11,7 +11,7 @@ The map example is minimal, may be much better with canvas rendering and edge bu
 
 Please do not download the files directly from GitHub. You can use it as tileserver or use the links below. 
 
-### Download
+## Download
 
 You can download the entire tileset here (Google Drive, medium quality 512 px JPG tiles, full map is 65536x65536):
 
@@ -33,7 +33,7 @@ There's a seam in the middle of the map, it's not bad converting, it's in the ga
 
 ![vHP6v3w](https://github.com/user-attachments/assets/ad19a5e2-2ee1-4946-a67c-f2fccf3650fa)
 
-### Example
+## Example
 
 You can use this repository as a tileserver, minimal example:
 
