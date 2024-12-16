@@ -7,7 +7,9 @@ This repository hosts stalker 2 PDA tileset in the original 65536 x 65536 resolu
 I hosted the tileset on GitHub to have an access from other project and support the community.
 It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
 
-The map example is minimal, may be much better with canvas rendering and edge buffer, but this is for the another repository.
+The map example is minimal, may be much better with canvas rendering and edge buffer. Here's a larger example:
+
+* https://joric.github.io/stalker
 
 Please do not download the files directly from GitHub. You can use it as tileserver or use the links below. 
 
