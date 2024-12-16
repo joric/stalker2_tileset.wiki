@@ -7,6 +7,12 @@ This repository hosts stalker 2 PDA tileset in the original 65536 x 65536 resolu
 I hosted the tileset on GitHub to have an access from other project and support the community.
 It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
 
+Use it as so:
+
+```js
+L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {tileSize: 512, maxZoom: 7});
+```
+
 The map example is minimal, may be much better with canvas rendering and edge buffer. Here's a larger example:
 
 * https://joric.github.io/stalker It's pretty heavy, 60000+ markers. Still isn't full (e.g. no container and trigger references).
