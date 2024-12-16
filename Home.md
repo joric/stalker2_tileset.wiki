@@ -74,7 +74,7 @@ For the markers you'd have to scan all .cfg files in GameData and extract spawn 
 To identify the markers, draw them all in the square CRS (about 812800 units wide) and compare them to the existing maps.
 Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
 
-The region information is in the greyscale Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset is a texture that marks regions. Each region has its own color. It's not very web friendly because it needs pixel manipulation, it's better to trace it into vector paths.
+The region information is in the greyscale Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset is a texture that marks regions. Each region has its own color. It's not very web friendly because it needs pixel manipulation.
 
 ![Untitled](https://github.com/user-attachments/assets/d1db638f-ffd7-4a10-a328-39774f7ab720)
 
