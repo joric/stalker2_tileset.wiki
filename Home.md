@@ -9,7 +9,7 @@ It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS stora
 
 The map example is minimal, may be much better with canvas rendering and edge buffer. Here's a larger example:
 
-* https://joric.github.io/stalker It's pretty heavy, 60000+ markers. Still isn't full (e.g. triggers don't have references).
+* https://joric.github.io/stalker It's pretty heavy, 60000+ markers. Still isn't full (e.g. no containers, no trigger references).
 
 Please do not download the files directly from GitHub. You can use it as tileserver or use the links below. 
 
