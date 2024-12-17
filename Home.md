@@ -13,7 +13,7 @@ Use it as so:
 L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {tileSize: 512, maxZoom: 7});
 ```
 
-This is public domain, no attribution needed, the map belongs to CSG and not to me anyway.
+This is public domain, no attribution needed, the map belongs to GSC and not to me anyway.
 
 The map example is minimal, may be much better with canvas rendering and edge buffer. Here's a larger example:
 
