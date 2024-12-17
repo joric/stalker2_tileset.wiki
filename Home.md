@@ -2,7 +2,7 @@ Welcome to the stalker2_tileset wiki!
 
 This repository hosts stalker 2 PDA tileset in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
 
-* Live demo: https://joric.github.io/stalker2_tileset/
+* Live demo: https://joric.github.io/stalker2_tileset
 
 I hosted the tileset on GitHub to have an access from other project and support the community.
 It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
