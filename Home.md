@@ -15,7 +15,7 @@ L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {t
 
 The map example is minimal, may be much better with canvas rendering and edge buffer. Here's a larger example:
 
-* Live demo: https://joric.github.io/stalker It's pretty heavy, 60000+ markers. Still no container and trigger references.
+* Live demo: https://joric.github.io/stalker It's pretty heavy, 60000+ markers. Still lacks container/trigger references.
 
 Please do not download the files directly from GitHub. You can use it as tileserver or use the links below. 
 
