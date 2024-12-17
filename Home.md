@@ -25,7 +25,7 @@ You can download the entire tileset here (Google Drive, medium quality 512 px JP
 
 * [stalker2_tileset.64k.jpg.512px.zip](https://drive.google.com/file/d/1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW) (822M)
 
-You can look for high quality lossless source on [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv). LongerWarrior managed to export full resolution (64k x 64k) map in 8 horizontal chunks. It is in T_WorldMap_UDIM.uasset. It's virtual texture and all mips data are in ubulk. You can't extract it normally, it is not an asset FModel can process, it needs patching for large data.
+You can look for high quality lossless source on [S.T.A.L.K.E.R. 2 Moding Community Discord](https://discord.gg/WNrwkbkqZv). LongerWarrior managed to export full resolution (64k x 64k) map in 8 horizontal chunks. It is in T_WorldMap_UDIM.uasset. It's virtual texture and all mips data are in ubulk. You can't extract it normally, it is not an asset FModel can process, it needs patching for large data. Map wiki has more info https://github.com/joric/maps/wiki/Stalker-2
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (hosted by LongerWarrior, chunks 1-8 of 8, about 5Gb total)
 * [stalker2-fullsize-map-64k-lossless.zip](https://drive.google.com/file/d/1s2T6-wCxMsQOHGrcp3RfU7jR6LAiZGTh) (mirror, just in case, same 8 chunks but zipped in a single file)
