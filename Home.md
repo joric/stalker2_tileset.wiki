@@ -90,5 +90,5 @@ Though using Leaflet is not the best choice, probably, because 3D elevation real
 
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
 * https://github.com/joric/maps/wiki/Fallout-London/
+* https://github.com/joric/maps/wiki/Stalker-2/
 * https://joric.github.io/supraland/3d/
-
