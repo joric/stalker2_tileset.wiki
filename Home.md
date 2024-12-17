@@ -80,9 +80,6 @@ For the markers you'd have to scan all .cfg files in GameData and extract spawn 
 See https://github.com/joric/maps/wiki/Stalker-2/ for details.
 
 To identify the markers, draw them all in the square CRS (about 812900 units wide) and compare them to the existing maps.
-
-The 812900 is apparently largest landscape allowed in UE5 (8129x8129) with 100x scaling, see https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-technical-guide-in-unreal-engine
-
 Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster).
 
 ![Untitled](https://github.com/user-attachments/assets/d1db638f-ffd7-4a10-a328-39774f7ab720)
