@@ -13,6 +13,8 @@ Use it as so:
 L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {tileSize: 512, maxZoom: 7});
 ```
 
+This is public domain, no attribution needed, the map belongs to CSG and not to me anyway.
+
 The map example is minimal, may be much better with canvas rendering and edge buffer. Here's a larger example:
 
 * Live demo: https://joric.github.io/stalker It's pretty heavy, 60000+ markers. Still no container and trigger references.
@@ -85,10 +87,6 @@ Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](htt
 ![Untitled](https://github.com/user-attachments/assets/d1db638f-ffd7-4a10-a328-39774f7ab720)
 
 Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
-
-## License
-
-This is public domain, no attribution required, the map belongs to CSG and not to me anyway.
 
 ## References
 
