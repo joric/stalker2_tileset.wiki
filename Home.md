@@ -86,6 +86,10 @@ Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](htt
 
 Though using Leaflet is not the best choice, probably, because 3D elevation really helps, I used maptalks for 3D.
 
+## License
+
+This is public domain, no attribution required, the map belongs to CSG and not to me anyway.
+
 ## References
 
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
