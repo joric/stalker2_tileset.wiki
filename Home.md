@@ -77,6 +77,8 @@ Stalker 2 uses a proprietary plugin that stores all the metainfo in .cfg files. 
 
 For the markers you'd have to scan all .cfg files in GameData and extract spawn coordinates and other properties. I personally just use FModel to export all .cfg files as raw data, then read them from the disk.
 
+See https://github.com/joric/maps/wiki/Stalker-2/ for details.
+
 The region information is in Stalker2/Content/LevelBitmaps/T_Regions_Map.uasset it is a 2048x2048 greyscale texture that marks regions. Each region has its own color. It's not very web friendly because it needs pixel manipulation. The file is just 20 kb though:
 
 ![T_Regions_Map](https://github.com/user-attachments/assets/47a5a923-7230-495a-b201-f7cc13242b4a)
