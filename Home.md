@@ -18,7 +18,7 @@ The map example is minimal, may be much better with canvas rendering and edge bu
 * Live demo: https://joric.github.io/stalker It's pretty heavy, 60000+ markers. Still lacks container/trigger references.
 * Map wiki: https://github.com/joric/maps/wiki/Stalker-2
 
-Please do not download the files directly from GitHub. You can use it as tileserver or use the links below. 
+Please do not download the image directly from GitHub. You can use it as tileserver or use the links below. 
 
 ## Download
 
