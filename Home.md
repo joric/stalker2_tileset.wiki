@@ -11,7 +11,7 @@ It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS stora
 Use it as so:
 
 ```js
-L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {tileSize: 512, maxZoom: 7});
+L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {tileSize: 512, maxNativeZoom: 7});
 ```
 
 The map example is minimal, may be much better with canvas rendering and edge buffer. Here's a larger example:
