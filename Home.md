@@ -13,7 +13,7 @@ Usage:
 L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {tileSize: 512, maxNativeZoom: 7});
 ```
 
-The map example is minimal, may be much better with canvas rendering and edge buffer. Here's a larger example:
+Example map:
 
 * Live demo: https://joric.github.io/stalker
 * Map wiki: https://github.com/joric/maps/wiki/Stalker-2
