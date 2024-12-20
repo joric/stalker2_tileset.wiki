@@ -83,7 +83,7 @@ window.onload = function() {
 </script>
 ```
 
-Markers use square CRS (about 812900 units wide). Drawing all markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). I use leaflet mostly for prototyping, then I convert to [Maptalks](https://github.com/maptalks).
+In-game markers use square CRS (about 812900 units wide). Drawing all markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). I use leaflet mostly for prototyping, then I convert to [Maptalks](https://github.com/maptalks).
 
 * More about extracting markers from the game: https://github.com/joric/maps/wiki/Stalker-2#markers
 * Example map (WIP): https://joric.github.io/stalker/
