@@ -26,7 +26,7 @@ You can download the entire tileset here (Google Drive, medium quality 512 px JP
 
 * [stalker2_tileset.64k.jpg.512px.zip](https://drive.google.com/uc?export=download&id=1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW) (822M)
 
-More info on extracting this tileset here: https://github.com/joric/maps/wiki/Stalker-2#tileset
+A lossles one (more info on extracting this tileset here: https://github.com/joric/maps/wiki/Stalker-2#tileset):
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (hosted by LongerWarrior, chunks 1-8 of 8, about 5Gb total)
 * [stalker2-fullsize-map-64k-lossless.zip](https://drive.google.com/uc?export=download&id=1s2T6-wCxMsQOHGrcp3RfU7jR6LAiZGTh) (mirror, just in case, same 8 chunks but zipped in a single file)
