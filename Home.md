@@ -38,11 +38,11 @@ Processing a 64k image is kind of hard so I combined those chunks into a single 
 
 The tileset was cut with [gentiles.py](https://github.com/joric/supraland/wiki/Scripts#gentilespy) from the 32k image (the first 6 zoom levels) and then the last zoom level was cut separately from the 64k images using those scripts on the Google Drive. The JPEG compression was PIL default (75%).
 
+* **Upd.** 2024-12-20: Added some "extras", you can download them from my Google Drive directory above.
+
 There's a seam in the middle of the map, it's not bad converting, it's in the game (1.0.3). Looking forward to the next update.
 
 ![vHP6v3w](https://github.com/user-attachments/assets/ad19a5e2-2ee1-4946-a67c-f2fccf3650fa)
-
-* **Upd.** 2024-12-20: Added some "extras", you can download them from my Google Drive directory above.
 
 ## Example
 
