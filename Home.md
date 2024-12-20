@@ -1,12 +1,12 @@
 Welcome to the stalker2_tileset wiki!
 
-Current game version is 1.0.3.
-
 This repository hosts stalker 2 PDA tileset in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
 
 * https://joric.github.io/stalker2_tileset minimal example
 * https://joric.github.io/stalker larger map example (60k markers and region/grid overlays)
 * https://github.com/joric/maps/wiki/Stalker-2 map wiki
+
+Current game version is 1.0.3.
 
 I hosted the tileset on GitHub to have an access from other project and support the community.
 It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
