@@ -17,16 +17,6 @@ L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {t
 
 Please do not download the images directly from GitHub. You can use it as tileserver or use the links below. 
 
-## Extras
-
-Added some extra layers (2024-12-20), you can also download them from my Google Drive folder (extras.zip):
-
-* extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x12951 -> 16384x16384, jpg)
-* extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
-* extras/s1: https://www.nexusmods.com/stalker2heartofchornobyl/images/212 (8599x7452 -> 8192x8192, png)
-
-With the added extras, the repository size is almost precisely 1GB allowed on GitHub Pages.
-
 ## Download
 
 The tileset was cut with [gentiles.py](https://github.com/joric/supraland/wiki/Scripts#gentilespy) from the 32k image (the first 6 zoom levels) and then the last zoom level was cut separately from the 64k images using those scripts on the Google Drive. The JPEG compression was PIL default (75%).
@@ -44,6 +34,18 @@ Processing a 64k image is kind of hard so I combined those chunks into a single 
 
 * [stalker2_map_joric.32768x32768.hq.jpg](https://drive.google.com/file/d/1zblPwn22soiv2_3HiCrLhwa6G04oTaBp) (105 Mb)
 * [Google Drive/Stalker 2 folder](https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM) (You can download more stuff here, e.g. scripts and "extras")
+
+## Extras
+
+Added some extra layers (2024-12-20), you can also download them from my Google Drive folder (extras.zip):
+
+* extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x12951 -> 16384x16384, jpg)
+* extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
+* extras/s1: https://www.nexusmods.com/stalker2heartofchornobyl/images/212 (8599x7452 -> 8192x8192, png)
+
+With the added extras, the repository size is almost precisely 1GB allowed on GitHub Pages.
+
+## Issues
 
 There's a seam in the middle of the map, it's not bad converting, it's in the game (1.0.3). Looking forward to the next update.
 
