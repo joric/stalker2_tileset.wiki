@@ -2,16 +2,16 @@ Welcome to the stalker2_tileset wiki!
 
 This repository hosts Stalker 2 (1.0.3) PDA map in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
 
-* Minimal example: https://joric.github.io/stalker2_tileset (just the tiles)
-* Larger example: https://joric.github.io/stalker (added search, vector overlays and 60k markers) ([Source](https://github.com/joric/stalker))
-
-I hosted the tileset on GitHub to have an access from other project and support the community.
+I uploaded the tileset on GitHub to have an access from other project and support the community.
 It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
 Usage:
 
 ```js
 L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {tileSize: 512, maxNativeZoom: 7});
 ```
+
+* Minimal example: https://joric.github.io/stalker2_tileset (just the tiles)
+* Larger example: https://joric.github.io/stalker (added search, vector overlays and 60k markers) ([Source](https://github.com/joric/stalker))
 
 Please do not download the images directly from GitHub. You can use it as tileserver or use the links below. 
 
