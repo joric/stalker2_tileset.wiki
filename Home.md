@@ -46,12 +46,6 @@ Added some extra layers (2024-12-20), you can also download them from my Google 
 
 With the added extras, the repository size is almost precisely 1GB allowed on GitHub Pages.
 
-## Issues
-
-There's a seam in the middle of the map, it's NOT bad converting, it's in the game (1.0.3). Looking forward to the next update.
-
-![vHP6v3w](https://github.com/user-attachments/assets/ad19a5e2-2ee1-4946-a67c-f2fccf3650fa)
-
 ## Example
 
 You can use this repository as a tileserver, minimal example:
@@ -88,6 +82,14 @@ In-game markers use square CRS (about 812900 units wide). Drawing all markers wo
 
 * More about extracting markers from the game: https://github.com/joric/maps/wiki/Stalker-2#markers
 * Example map (WIP): https://joric.github.io/stalker/
+
+## Issues
+
+There's a seam in the middle of the map, it's NOT bad converting, it's in the game (1.0.3). Looking forward to the next update.
+
+**Upd.** The seams are still there in 1.1.1.
+
+![image](https://github.com/user-attachments/assets/0bad3cb6-b06a-4ce6-9cea-380d3d6c2afc)
 
 ## References
 
