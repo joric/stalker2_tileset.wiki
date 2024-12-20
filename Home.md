@@ -5,7 +5,7 @@ Welcome to the stalker2_tileset wiki!
 This is Stalker 2 (1.0.3) PDA map in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
 
 I uploaded it on GitHub to have an access from other project and support the community.
-It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
+It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported.
 Usage:
 
 ```js
