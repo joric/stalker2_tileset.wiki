@@ -87,7 +87,7 @@ In-game markers use square CRS (about 812900 units wide). Drawing all markers wo
 
 There are visible seams in the map, it's NOT from converting, it's in the game (1.0.3). Looking forward to the next update.
 
-**Upd.** The seams are still there in 1.1.1 (Rostok factory)
+**Upd.** The seams are still there in 1.1.1 (e.g. Rostok factory):
 
 ![image](https://github.com/user-attachments/assets/77f53cc8-3882-4d80-8a90-d7a3d9afeea3)
 
