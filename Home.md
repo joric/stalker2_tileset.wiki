@@ -1,6 +1,6 @@
 Welcome to the stalker2_tileset wiki!
 
-This repository hosts Stalker 2 (1.0.3) tileset in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
+This repository hosts Stalker 2 (1.0.3) PDA map in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
 
 * Minimal example: https://joric.github.io/stalker2_tileset (just the tiles)
 * Larger example: https://joric.github.io/stalker (added search, vector overlays and 60k markers) ([Source](https://github.com/joric/stalker))
