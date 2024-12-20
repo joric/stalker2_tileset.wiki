@@ -89,7 +89,7 @@ There's a seam in the middle of the map, it's NOT bad converting, it's in the ga
 
 **Upd.** The seams are still there in 1.1.1.
 
-![image](https://github.com/user-attachments/assets/0bad3cb6-b06a-4ce6-9cea-380d3d6c2afc)
+![image](https://github.com/user-attachments/assets/77f53cc8-3882-4d80-8a90-d7a3d9afeea3)
 
 ## References
 
