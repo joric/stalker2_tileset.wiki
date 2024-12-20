@@ -26,7 +26,7 @@ You can download the entire tileset here (Google Drive, medium quality 512 px JP
 
 The tileset was cut with [gentiles.py](https://github.com/joric/supraland/wiki/Scripts#gentilespy) from the 32k image (the first 6 zoom levels) and then the last zoom level was cut separately from the 64k images using those scripts on the Google Drive. The JPEG compression was PIL default (75%).
 
-A lossless source (more info on extracting this tileset here: https://github.com/joric/maps/wiki/Stalker-2#tileset):
+A lossless source (more info on extracting it here: https://github.com/joric/maps/wiki/Stalker-2#tileset):
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (hosted by LongerWarrior, chunks 1-8 of 8, about 5Gb total)
 * [stalker2-fullsize-map-64k-lossless.zip](https://drive.google.com/uc?export=download&id=1s2T6-wCxMsQOHGrcp3RfU7jR6LAiZGTh) (mirror, just in case, same 8 chunks but zipped in a single file)
