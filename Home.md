@@ -4,7 +4,6 @@ This repository hosts stalker 2 PDA tileset in the original 65536 x 65536 resolu
 
 * Minimal example: https://joric.github.io/stalker2_tileset (just the tiles)
 * Larger example: https://joric.github.io/stalker (with search, vector overlays and 60k markers) ([Source](https://github.com/joric/stalker))
-* Map wiki: https://github.com/joric/maps/wiki/Stalker-2
 
 Current game version is 1.0.3.
 
