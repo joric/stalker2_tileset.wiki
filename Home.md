@@ -17,7 +17,7 @@ L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {t
 
 Please do not download the images directly from GitHub. You can use it as tileserver or use the links below. 
 
-2024-12-20: Added some extra layers, you also can download them from my Google Drive folder below.
+2024-12-20: Added some extra layers, you can also download them from my Google Drive folder below.
 
 * extras/wb: "World Base" from `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset`
 * extras/ld: "LD Scheme" from `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset`
