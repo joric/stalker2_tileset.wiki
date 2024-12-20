@@ -39,7 +39,7 @@ There's a seam in the middle of the map, it's not bad converting, it's in the ga
 
 ## Extras
 
-2024-12-20: Added some extra layers, you can also download them from my Google Drive folder.
+2024-12-20: Added some extra layers, you can also download them from my Google Drive folder (extras.zip):
 
 * extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x1951 -> 16384x16384, jpg)
 * extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
