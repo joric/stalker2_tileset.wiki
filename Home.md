@@ -1,7 +1,7 @@
 Welcome to the stalker2_tileset wiki!
 
-* Minimal example: https://joric.github.io/stalker2_tileset (just the tiles)
-* Larger example: https://joric.github.io/stalker (added search, vector overlays and 60k markers) ([Source](https://github.com/joric/stalker))
+* Live demo: https://joric.github.io/stalker2_tileset (just the tiles)
+* Map: https://joric.github.io/stalker (added search, vector overlays and 60k markers) ([Source](https://github.com/joric/stalker))
 * Map wiki: https://github.com/joric/maps/wiki/Stalker-2
 
 ## Tiles
