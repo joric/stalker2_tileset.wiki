@@ -1,6 +1,8 @@
 Welcome to the stalker2_tileset wiki!
 
-This repository hosts Stalker 2 (1.0.3) PDA map in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
+## Tiles
+
+This is Stalker 2 (1.0.3) PDA map in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
 
 I uploaded it on GitHub to have an access from other project and support the community.
 It's just a little bit under 1GB allowed on GitHub Pages. I cannot use LFS storage because serving LFS files is not supported by GitHub Pages.
@@ -14,6 +16,14 @@ L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {t
 * Larger example: https://joric.github.io/stalker (added search, vector overlays and 60k markers) ([Source](https://github.com/joric/stalker))
 
 Please do not download the images directly from GitHub. You can use it as tileserver or use the links below. 
+
+## Extras
+
+2024-12-20: Added some extra layers, you can also download them from my Google Drive folder (extras.zip):
+
+* extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x1951 -> 16384x16384, jpg)
+* extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
+* extras/s1: https://www.nexusmods.com/stalker2heartofchornobyl/images/212 (8599x7452 -> 8192x8192, png)
 
 ## Download
 
@@ -36,14 +46,6 @@ Processing a 64k image is kind of hard so I combined those chunks into a single 
 There's a seam in the middle of the map, it's not bad converting, it's in the game (1.0.3). Looking forward to the next update.
 
 ![vHP6v3w](https://github.com/user-attachments/assets/ad19a5e2-2ee1-4946-a67c-f2fccf3650fa)
-
-## Extras
-
-2024-12-20: Added some extra layers, you can also download them from my Google Drive folder (extras.zip):
-
-* extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x1951 -> 16384x16384, jpg)
-* extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
-* extras/s1: https://www.nexusmods.com/stalker2heartofchornobyl/images/212 (8599x7452 -> 8192x8192, png)
 
 ## Example
 
