@@ -47,7 +47,7 @@ With the added extras, the repository size is almost precisely 1GB allowed on Gi
 
 ## Issues
 
-There's a seam in the middle of the map, it's not bad converting, it's in the game (1.0.3). Looking forward to the next update.
+There's a seam in the middle of the map, it's NOT bad converting, it's in the game (1.0.3). Looking forward to the next update.
 
 ![vHP6v3w](https://github.com/user-attachments/assets/ad19a5e2-2ee1-4946-a67c-f2fccf3650fa)
 
