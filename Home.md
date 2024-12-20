@@ -42,6 +42,8 @@ There's a seam in the middle of the map, it's not bad converting, it's in the ga
 
 ![vHP6v3w](https://github.com/user-attachments/assets/ad19a5e2-2ee1-4946-a67c-f2fccf3650fa)
 
+* **Upd.** 2024-12-20: Added some "extras", you can download them from my Google Drive directory above.
+
 ## Example
 
 You can use this repository as a tileserver, minimal example:
