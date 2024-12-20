@@ -25,6 +25,8 @@ Added some extra layers (2024-12-20), you can also download them from my Google 
 * extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
 * extras/s1: https://www.nexusmods.com/stalker2heartofchornobyl/images/212 (8599x7452 -> 8192x8192, png)
 
+With the added extras, the repository size is almost precisely 1GB, maximum allowed on GitHub Pages.
+
 ## Download
 
 The tileset was cut with [gentiles.py](https://github.com/joric/supraland/wiki/Scripts#gentilespy) from the 32k image (the first 6 zoom levels) and then the last zoom level was cut separately from the 64k images using those scripts on the Google Drive. The JPEG compression was PIL default (75%).
