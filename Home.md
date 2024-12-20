@@ -19,9 +19,9 @@ Please do not download the images directly from GitHub. You can use it as tilese
 
 2024-12-20: Added some extra layers, you can download them from my Google Drive folder below.
 
-* wb: "World Base" from `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset`
-* ld: "LD Scheme" from `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset`
-* s1: "Stalker 1" from https://www.nexusmods.com/stalker2heartofchornobyl/images/212
+* extras/wb: "World Base" from `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset`
+* extras/ld: "LD Scheme" from `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset`
+* extras/s1: "Stalker 1" from https://www.nexusmods.com/stalker2heartofchornobyl/images/212
 
 ## Download
 
