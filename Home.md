@@ -83,6 +83,8 @@ For the markers you'd have to scan all .cfg files in GameData and extract spawn 
 
 Markers use square CRS (about 812900 units wide). Drawing 100k+ markers would need an OpenGL layer (e.g. [Leaflet.PixiOverlay](https://github.com/manubb/Leaflet.PixiOverlay)) or [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). I use leaflet mostly for prototyping, then I convert to [Maptalks](https://github.com/maptalks).
 
+Example map (WIP): https://joric.github.io/stalker/
+
 ## References
 
 * https://www.reddit.com/r/stalker/comments/1hd6me2/stalker_2_map_in_full_64k_resolution/
