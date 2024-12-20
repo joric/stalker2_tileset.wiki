@@ -1,6 +1,6 @@
 Welcome to the stalker2_tileset wiki!
 
-This repository hosts stalker 2 1.0.3 tileset in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
+This repository hosts Stalker 2 (1.0.3) tileset in the original 65536 x 65536 resolution (4 gigapixels) in 512 x 512 px jpeg tiles.
 
 * Minimal example: https://joric.github.io/stalker2_tileset (just the tiles)
 * Larger example: https://joric.github.io/stalker (added search, vector overlays and 60k markers) ([Source](https://github.com/joric/stalker))
@@ -29,7 +29,7 @@ You can download the entire tileset here (Google Drive, medium quality 512 px JP
 
 * [stalker2_tileset.64k.jpg.512px.zip](https://drive.google.com/uc?export=download&id=1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW) (822M)
 
-Current tileset is from 1.0.3. More info on extracting this tileset here: https://github.com/joric/maps/wiki/Stalker-2#tileset
+More info on extracting this tileset here: https://github.com/joric/maps/wiki/Stalker-2#tileset
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (hosted by LongerWarrior, chunks 1-8 of 8, about 5Gb total)
 * [stalker2-fullsize-map-64k-lossless.zip](https://drive.google.com/uc?export=download&id=1s2T6-wCxMsQOHGrcp3RfU7jR6LAiZGTh) (mirror, just in case, same 8 chunks but zipped in a single file)
