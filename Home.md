@@ -17,7 +17,7 @@ L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {t
 
 Please do not download the images directly from GitHub. You can use it as tileserver or use the links below. 
 
-* 2024-12-20: Added some "extras", you can download them from my Google Drive folder below.
+* 2024-12-20: Added some extra layers, you can download them from my Google Drive folder below.
 
 ## Download
 
