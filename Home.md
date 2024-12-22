@@ -27,7 +27,7 @@ You can download the entire tileset here (Google Drive, medium quality 512 px JP
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (original data hosted by LongerWarrior, 8 chunks, about 5Gb total)
 * [Google Drive/Stalker 2 folder](https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM) (You can download more stuff here, e.g. scripts and "extras")
 
-Processing a 64k image is kind of hard so I also publish a 32k 100 Mb jpeg (png would be 1.8 Gb).
+Processing a 64k image is kind of hard so I also publish a 32k 100 Mb HQ jpeg (png would be 1.8 Gb).
 
 * [stalker2_map_joric.32768x32768.hq.jpg](https://drive.google.com/file/d/1zblPwn22soiv2_3HiCrLhwa6G04oTaBp) (105 Mb)
 
