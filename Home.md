@@ -33,7 +33,7 @@ Processing a 64k image is kind of hard so I also publish a 32k 100 Mb jpeg (png 
 
 The tileset was cut with [gentiles.py](https://github.com/joric/supraland/wiki/Scripts#gentilespy) from the 32k png image (the first 6 zoom levels) and then the last zoom level was cut separately from the 64k images using those scripts on the Google Drive. The JPEG compression was PIL default (75%).
 
-More info on extracting it here: https://github.com/joric/maps/wiki/Stalker-2#tileset):
+More info on extracting it here: https://github.com/joric/maps/wiki/Stalker-2#tileset
 
 ## Extras
 
