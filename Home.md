@@ -23,7 +23,7 @@ Please do not download the images directly from GitHub. You can use it as tilese
 You can download the entire tileset here (Google Drive, medium quality 512 px JPG tiles, full map is 65536x65536):
 
 * [stalker2_tileset.64k.jpg.512px.zip](https://drive.google.com/uc?export=download&id=1Wh10QwyhzCdtOpP8Fjx8ZMPoXVHeqerW) (822M)
-* [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (hosted by LongerWarrior, chunks 1-8 of 8, about 5Gb total)
+* [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (original data hosted by LongerWarrior, chunks 1-8 of 8, about 5Gb total)
 * [stalker2-fullsize-map-64k-lossless.zip](https://drive.google.com/uc?export=download&id=1s2T6-wCxMsQOHGrcp3RfU7jR6LAiZGTh) (mirror, just in case, same 8 chunks but zipped in a single file)
 
 Processing a 64k image is kind of hard so I also publish a 32k 100 Mb jpeg (png would be 1.8 Gb).
