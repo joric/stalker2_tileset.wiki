@@ -16,7 +16,7 @@ Usage:
 L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {tileSize: 512, maxNativeZoom: 7});
 ```
 
-You don't need to scrape GitHub to get all the files. You can use it as tileserver or use the links below. 
+You don't need to scrape GitHub to get all the files. You can use it in a map as a tileserver or use the links below. 
 
 ## Download
 
