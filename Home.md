@@ -1,7 +1,8 @@
 Welcome to the stalker2_tileset wiki!
 
 * Live demo: https://joric.github.io/stalker2_tileset (just the tiles)
-* Interactive map example: https://joric.github.io/stalker (added markers and regions) ([Source](https://github.com/joric/stalker))
+* Interactive map example: https://joric.github.io/stalker
+* Interactive map source code: https://github.com/joric/stalker
 * Interactive map wiki: https://github.com/joric/maps/wiki/Stalker-2
 
 ## Tiles
