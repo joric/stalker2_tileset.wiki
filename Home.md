@@ -34,7 +34,7 @@ More info on extracting the tileset is here: https://github.com/joric/maps/wiki/
 
 ## Extras
 
-Added some extra layers (2024-12-20), you can also download them from my Google Drive folder (extras.zip):
+Added some extra layers (2024-12-20), you can also download them from [my Google Drive folder](https://drive.google.com/drive/folders/1Bpxfaakw_S6iOnrrx_C157DYMFRqRWzM) (extras.zip):
 
 * extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x12951 -> 16384x16384, jpg)
 * extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
