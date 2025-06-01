@@ -22,8 +22,6 @@ You don't need to scrape GitHub to get all the files. Either checkout repository
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (original data hosted by LongerWarrior, 8 chunks, about 5Gb total)
 
-The tileset was cut with [gentiles.py](https://github.com/joric/supraland/wiki/Scripts#gentilespy) from the 32k image (the first 6 zoom levels) and then the last zoom level was cut separately from the 64k images. The JPEG compression was PIL default (75%).
-
 More info on extracting the tileset is here: https://github.com/joric/maps/wiki/Stalker-2#tileset
 
 ## Extras
