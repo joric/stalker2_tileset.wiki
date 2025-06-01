@@ -22,6 +22,10 @@ You don't need to scrape GitHub to get all the files. Either checkout repository
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (original data hosted by LongerWarrior, 8 chunks, about 5Gb total)
 
+I would, however, much rather recommend extracting the map from game resources and using this script:
+
+* https://github.com/joric/stalker/blob/main/scripts/vt_simple.py
+
 More info on extracting the tileset is here: https://github.com/joric/maps/wiki/Stalker-2#tileset
 
 ## Extras
