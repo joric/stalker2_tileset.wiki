@@ -16,11 +16,9 @@ Usage:
 L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {tileSize: 512, maxNativeZoom: 7});
 ```
 
-You don't need to scrape GitHub to get all the files. You can just use this project as a tileserver or download images below. 
+You don't need to scrape GitHub to get all the files. You can just use this project as a tileserver. 
 
 ## Download
-
-You can download the entire tileset here (Google Drive, medium quality 512 px JPG tiles, full map is 65536x65536):
 
 * [stalker2-fullsize-map-64k-lossless.zip](https://drive.google.com/uc?export=download&id=1s2T6-wCxMsQOHGrcp3RfU7jR6LAiZGTh) (source data, 8 png chunks zipped in a single file)
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (original data hosted by LongerWarrior, 8 chunks, about 5Gb total)
