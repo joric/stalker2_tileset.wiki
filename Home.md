@@ -22,7 +22,7 @@ You don't need to scrape GitHub to get all the tiles. Either checkout repository
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (original data hosted by LongerWarrior, 8 chunks, about 5Gb total)
 
-You can use scripts from the [scripts](https://github.com/joric/stalker2_tileset/tree/main/scripts) directory to re-generate the tileset. The first few zoom levels are generated from 32k image using gentiles.py, the last level is generated separately from the chunks because PIL cannot handle 64k images.
+You can use scripts from the [scripts](https://github.com/joric/stalker2_tileset/tree/main/scripts) directory to re-generate the tileset. The first few zoom levels are generated from the 32k image, the last level is generated separately from the chunks because PIL cannot handle 64k images.
 
 More info on extracting the tileset is here: https://github.com/joric/maps/wiki/Stalker-2#tileset
 
