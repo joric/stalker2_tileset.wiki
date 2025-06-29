@@ -20,7 +20,7 @@ You don't need to scrape GitHub to get all the tiles. Either checkout repository
 
 ## Download
 
-* [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (map 1.0.3, hosted by LongerWarrior, 8 chunks, about 5Gb total)
+* [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) - map 1.0.3 (generators aren't visible) hosted by LongerWarrior, 8 chunks, about 5Gb total
 
 ## Scripts
 
