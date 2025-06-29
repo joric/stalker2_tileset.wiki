@@ -22,7 +22,7 @@ You don't need to scrape GitHub to get all the tiles. Either checkout repository
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) (map from game 1.0.3 hosted by LongerWarrior, 8 chunks, about 5Gb total)
 
-The later maps (starting from game 1.3) partially reveal the generators, use scripts below to extract the newer maps from the game.
+The later maps (starting from game 1.3) reveal the generators, use scripts below to extract the newer maps from the game.
 
 ## Scripts
 
