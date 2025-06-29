@@ -26,9 +26,10 @@ You can also use scripts below to extract the image data from the game.
 
 ## Scripts
 
-You can use scripts from the [scripts](https://github.com/joric/stalker2_tileset/tree/main/scripts) directory to extract and re-generate the tileset from the game. The first few zoom levels are generated from a 32k image, the last level is generated separately from the chunks because PIL cannot handle 64k images.
+You can use scripts from the scripts directory to extract and re-generate the tileset from the game. The first few zoom levels are generated from a 32k image, the last level is generated separately from the chunks because PIL cannot handle 64k images.
 
-More info on extracting the tileset is here: https://github.com/joric/maps/wiki/Stalker-2#tileset
+* Scripts directory: https://github.com/joric/stalker2_tileset/tree/main/scripts
+* More info on extracting the tileset is here: https://github.com/joric/maps/wiki/Stalker-2#tileset
 
 ## Extras
 
