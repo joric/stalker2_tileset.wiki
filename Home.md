@@ -24,7 +24,7 @@ You don't need to scrape GitHub to get all the tiles. Either checkout repository
 
 ## Scripts
 
-You can use scripts from the [scripts](https://github.com/joric/stalker2_tileset/tree/main/scripts) directory to extract and re-generate the tileset. The first few zoom levels are generated from the 32k image, the last level is generated separately from the chunks because PIL cannot handle 64k images.
+You can use scripts from the [scripts](https://github.com/joric/stalker2_tileset/tree/main/scripts) directory to extract and re-generate the tileset from the game. The first few zoom levels are generated from the 32k image, the last level is generated separately from the chunks because PIL cannot handle 64k images.
 
 More info on extracting the tileset is here: https://github.com/joric/maps/wiki/Stalker-2#tileset
 
