@@ -29,6 +29,8 @@ You can use scripts from the scripts directory to extract and re-generate the ti
 * Scripts directory: https://github.com/joric/stalker2_tileset/tree/main/scripts
 * More info: https://github.com/joric/maps/wiki/Stalker-2#tileset
 
+Use `extract.cmd` to get the `.ubulk`, then `vt_simple.py` to export chunks, then `chunks_to_32k.py` to get a 32k image, then `make_tiles.cmd` to make first zoom levels, then `chunks_to_last_level.py` to generate tiles for the last zoom level.
+
 ## Extras
 
 Added some extra layers (2024-12-20):
