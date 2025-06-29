@@ -20,7 +20,7 @@ You don't need to scrape GitHub to get all the tiles. Either checkout repository
 
 ## Download
 
-* [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) Hosted by LongerWarrior, 8 chunks, about 5Gb total (Dec 1 2024). The later maps (starting from the 1.3 update) have less fog of war, use scripts below to extract the newer maps from the game.
+* [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) Hosted by LongerWarrior, 8 chunks, about 5Gb total (Dec 1 2024). The later maps (starting from the 1.3 update) have less fog of war, use scripts to extract the newer maps from the game.
 
 ## Scripts
 
