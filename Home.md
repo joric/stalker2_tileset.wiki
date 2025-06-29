@@ -22,7 +22,7 @@ Don't scrape GitHub Pages to get the tiles. Either checkout the [repository](htt
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) old version (1.0.2, Dec 1 2024), hosted by LongerWarrior, 8 chunks, about 5Gb total. Current update have less fog of war (starting from the 1.3), use scripts to extract the newer images from the game.
 
-You can also use scripts to extract the tiles from the game, if you need them locally.
+You can also use scripts below to extract the tiles from the game.
 
 ## Scripts
 
