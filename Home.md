@@ -75,10 +75,10 @@ In-game markers use square CRS (about 812900 units wide). Drawing all markers wo
 
 ## Issues
 
-There are random visible seams in the map, it's NOT from converting, it's in the game (1.0.2). Looking forward to update.
+There are random visible seams in the map, it's NOT from converting, it's in the game (1.0.2). See the Rostok factory.
 
 * 2025-03-18 (update 1.3) lifted some fog of war (generators, etc.), did not remove the seams.
-* 2025-05-29 (update 1.3.4) the seams are still there (see Rostok factory).
+* 2025-05-29 (update 1.3.4) the seams are still there.
 
 ![image](https://github.com/user-attachments/assets/77f53cc8-3882-4d80-8a90-d7a3d9afeea3)
 
