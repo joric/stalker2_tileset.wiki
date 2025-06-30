@@ -1,5 +1,7 @@
 Welcome to the stalker2_tileset wiki!
 
+The tileset was updated to 1.4.2 (2025-06-01).
+
 * Live demo: https://joric.github.io/stalker2_tileset/
 * Interactive map example: https://joric.github.io/stalker/
 * Interactive map wiki: https://github.com/joric/maps/wiki/Stalker-2
