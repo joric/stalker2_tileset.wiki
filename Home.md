@@ -6,8 +6,8 @@ The tileset was updated to 1.5 (2025-06-25).
 
 There is also an interactive map based on these tilesets:
 
-* Interactive map: https://joric.github.io/stalker/
-* Interactive map wiki: https://github.com/joric/maps/wiki/Stalker-2
+* Live demo: https://joric.github.io/stalker/
+* Wiki: https://github.com/joric/maps/wiki/Stalker-2
 
 ## Tiles
 
