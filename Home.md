@@ -38,7 +38,7 @@ You can use scripts from the scripts directory to extract and re-generate the ti
 
 ## Extras
 
-Added some extra layers from 1.2.1 (2024-12-20):
+Added some extra layers from 1.0.2 (2024-12-20):
 
 * extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x12951 -> 16384x16384, jpg)
 * extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
