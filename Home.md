@@ -3,6 +3,7 @@ Welcome to the stalker2_tileset wiki!
 The tileset was updated to 1.5 (2025-06-25).
 
 * Web: https://joric.github.io/stalker2_tileset/
+* Source: https://github.com/joric/stalker2_tileset/
 
 There is also an interactive map based on these tilesets:
 
