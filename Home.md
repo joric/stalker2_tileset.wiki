@@ -23,9 +23,9 @@ L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {t
 
 ## Download
 
-The PDA map is in `T_WorldMap_UDIM.uasset`, it's a 64k virtual texture that FModel can't process.
-
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) old version (1.0.2, Dec 1 2024), hosted by LongerWarrior, 8 chunks, about 5Gb total. Current update have less fog of war (starting from the 1.3), use scripts to extract the newer images from the game.
+
+The PDA map is in `T_WorldMap_UDIM.uasset`, it's a 64k virtual texture that FModel can't process (use scripts below).
 
 You don't have to scrape GitHub Pages to get recent tiles. Either checkout the [repository](https://github.com/joric/stalker2_tileset.git), or just use this project as a tileserver.
 
