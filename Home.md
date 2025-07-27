@@ -36,13 +36,12 @@ You can use scripts from the scripts directory to extract and re-generate the ti
 Added some extra layers from 1.2.1 (2024-12-20):
 
 * extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x12951 -> 16384x16384, jpg)
-* extras/wl: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_LEGEND.uasset` (8192x8192, jpg, 1.3.1 update)
 * extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
 * extras/s1: https://www.nexusmods.com/stalker2heartofchornobyl/images/212 (8599x7452 -> 8192x8192, png)
 
 "LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
 
-* 2025-07-27 looks like they updated raster maps in 1.3.1, T_GLOBAL_MAP_LEGEND is 8k now and uses PDA map ([Reddit](https://www.reddit.com/r/stalker/comments/1jtdvam/exact_locations_of_2_upcoming_factions_dlc/)).
+* extras/wl: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_LEGEND.uasset` (8192x8192, jpg, 1.3.1 update) ([Reddit](https://www.reddit.com/r/stalker/comments/1jtdvam/exact_locations_of_2_upcoming_factions_dlc/)))
 
 ## Example
 
