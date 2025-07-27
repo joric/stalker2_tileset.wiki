@@ -38,7 +38,7 @@ You can use scripts from the scripts directory to extract and re-generate the ti
 
 ## Extras
 
-Added some extra layers from 1.0 (2024-12-20):
+Added some extra layers from 1.0.2 (2024-12-20):
 
 * extras/wb: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_BASE.uasset` (12951x12951 -> 16384x16384, jpg)
 * extras/ld: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_WorldMap_LDScheme.uasset` (4096x4096, png)
@@ -46,7 +46,7 @@ Added some extra layers from 1.0 (2024-12-20):
 
 "LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
 
-Added new layer from 1.5 (2025-07-27):
+Added new layer from 1.5.2 (2025-07-27):
 
 * extras/wl: `Stalker2/Content/_Stalker_2/maps/WorldMap/T_GLOBAL_MAP_LEGEND.uasset` (8192x8192, jpg, see [Reddit](https://www.reddit.com/r/stalker/comments/1jzrjwf/stalker_2_we_need_cut_locations_to_be_brought_back/n5eb801/)) 
 
