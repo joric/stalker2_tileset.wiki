@@ -41,7 +41,7 @@ Added some extra layers from 1.2.1 (2024-12-20):
 
 "LD" in T_WorldMap_LDScheme.uasset possibly means "Low Detail". Or "Longer Days". Or "Last Day". Not sure.
 
-* 2025-07-27 looks like they updated raster maps in 1.3.1, T_GLOBAL_MAP_BASE is 8k now and uses PDA map ([Reddit](https://www.reddit.com/r/stalker/comments/1jtdvam/exact_locations_of_2_upcoming_factions_dlc/)). I am not going to update mine because it doesn't seem to add anything sensible.
+* 2025-07-27 looks like they updated raster maps in 1.3.1, T_GLOBAL_MAP_BASE is 8k now and uses PDA map ([Reddit](https://www.reddit.com/r/stalker/comments/1jtdvam/exact_locations_of_2_upcoming_factions_dlc/)). I am not going to update mine because the new map is lower resolution.
 
 ## Example
 
