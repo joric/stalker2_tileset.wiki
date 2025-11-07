@@ -29,7 +29,7 @@ Don't scrape GitHub Pages to get tiles. Either checkout the [repository](https:/
 You can use scripts from the scripts directory to extract and re-generate the tileset from the game. The last zoom level is generated separately from the chunks because PIL cannot handle 64k images. Use `extract.cmd` to get the `.ubulk`, then `vt_simple.py` to export chunks, then `chunks_to_32k.py` to get a 32k image, then `make_tiles.cmd` to make first zoom levels, then `chunks_to_last_level.py` to generate tiles for the last zoom level.
 
 * Scripts directory: https://github.com/joric/stalker2_tileset/tree/main/scripts
-* More info: https://github.com/joric/stalker/wiki/#tileset
+* More info: https://github.com/joric/stalker/wiki/
 
 ## Extras
 
