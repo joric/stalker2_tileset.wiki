@@ -25,6 +25,8 @@ The PDA map is in `T_WorldMap_UDIM.uasset`, it's a 64k virtual texture that FMod
 
 Don't scrape GitHub Pages to get tiles. Either checkout the [repository](https://github.com/joric/stalker2_tileset), or (better) just use this project as a tileserver.
 
+Stalker 2.0 update introduces a new map, `T_DLCWorldMap_UDIM`. CNPP is slightly revealed but it's really lowres. Added to extras.
+
 ## Scripts
 
 You can use scripts from the scripts directory to extract and re-generate the tileset from the game. The last zoom level is generated separately from the chunks because PIL cannot handle 64k images. Use `extract.cmd` to get the `.ubulk`, then `vt_simple.py` to export chunks, then `chunks_to_32k.py` to get a 32k image, then `make_tiles.cmd` to make first zoom levels, then `chunks_to_last_level.py` to generate tiles for the last zoom level.
