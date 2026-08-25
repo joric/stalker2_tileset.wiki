@@ -25,7 +25,7 @@ The PDA map is in `T_WorldMap_UDIM.uasset`, it's a 64k virtual texture that FMod
 
 Don't scrape GitHub Pages to get tiles. Either checkout the [repository](https://github.com/joric/stalker2_tileset), or (better) just use this project as a tileserver.
 
-Stalker 2.0 update introduces a new map, `T_DLCWorldMap_UDIM`. CNPP is slightly revealed but it's really lowres. Added to extras.
+Stalker 2.0 update introduces a new map, `T_DLCWorldMap_UDIM`, opens Iron Forest. It is only 16k though, not 64k. Added to extras as `dlc`.
 
 ## Scripts
 
