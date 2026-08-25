@@ -23,7 +23,7 @@ The PDA map is in `T_WorldMap_UDIM.uasset`, it's a 64k virtual texture that FMod
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) old version (1.0.2, Dec 1 2024), hosted by LongerWarrior, 8 chunks, about 5Gb total. Current update have less fog of war (starting from the 1.3), use scripts to extract the newer images from the game.
 
-Don't scrape GitHub Pages to get tiles. Either checkout the [repository](https://github.com/joric/stalker2_tileset), or (better) just use this project as a tileserver.
+Don't scrape GitHub Pages to get tiles. You won't be able to do it anyway, the tileset size is about 1Gb and GitHub pages traffic is limited to 100Mb a month. Either checkout the [repository](https://github.com/joric/stalker2_tileset), or (better) just use this project as a tileserver.
 
 Stalker 2.0 update introduced a new map, `T_DLCWorldMap_UDIM`, that opens Iron Forest. It is only 16k though, not 64k.
 
