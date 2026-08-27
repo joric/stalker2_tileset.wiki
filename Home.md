@@ -34,7 +34,7 @@ You can use scripts from the scripts directory to extract and re-generate the ti
 
 ## Extras
 
-**New** Stalker 2.0 update introduced a new map, `T_DLCWorldMap_UDIM`, opens Iron Forest. It is only 16k though, not 64k.
+* **New!** Stalker 2.0 update introduced `T_DLCWorldMap_UDIM` map, that opens Iron Forest. It is only 16k though, not 64k.
 
 Added some extra layers from 1.0 (2024-12-20):
 
