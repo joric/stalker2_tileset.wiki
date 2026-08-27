@@ -25,8 +25,6 @@ The PDA map is in `T_WorldMap_UDIM.uasset`, it's a 64k virtual texture that FMod
 
 * [Google Drive/Stalker2_Map folder](https://drive.google.com/drive/folders/1Ub0qDZ2P5nYlAcujbyqss3KkhSRfvfRi) old version (1.0.2, Dec 1 2024), hosted by LongerWarrior, 8 chunks, about 5Gb total. Current update have less fog of war (starting from the 1.3), use scripts to extract the newer images from the game.
 
-Stalker 2.0 update introduced a new map, `T_DLCWorldMap_UDIM`, that opens Iron Forest. It is only 16k though, not 64k.
-
 ## Scripts
 
 You can use scripts from the scripts directory to extract and re-generate the tileset from the game. The last zoom level is generated separately from the chunks because PIL cannot handle 64k images. Use `extract.cmd` to get the `.ubulk`, then `vt_simple.py` to export chunks, then `chunks_to_32k.py` to get a 32k image, then `make_tiles.cmd` to make first zoom levels, then `chunks_to_last_level.py` to generate tiles for the last zoom level.
@@ -35,6 +33,8 @@ You can use scripts from the scripts directory to extract and re-generate the ti
 * More info: https://github.com/joric/stalker/wiki/
 
 ## Extras
+
+**New** Stalker 2.0 update introduced a new map, `T_DLCWorldMap_UDIM`, opens Iron Forest. It is only 16k though, not 64k.
 
 Added some extra layers from 1.0 (2024-12-20):
 
