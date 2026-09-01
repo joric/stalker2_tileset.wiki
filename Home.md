@@ -19,7 +19,7 @@ L.tileLayer('https://joric.github.io/stalker2_tileset/tiles/{z}/{x}/{y}.jpg', {t
 
 ## Download
 
-Please don't scrape the site to get all the tiles at once, GitHub pages traffic is limited (it's 100Gb a month). Either checkout the repository, or just use this project as a tileserver for your map.
+Please don't scrape the site to get all the tiles at once, GitHub pages traffic is limited (last time I checked it was 100Gb a month). Either checkout the repository, or just use this project as a tileserver for your map.
 
 The PDA map is in `T_WorldMap_UDIM.uasset`, it's a 64k virtual texture that FModel can't process (see the scripts section).
 
